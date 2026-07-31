@@ -1,0 +1,2 @@
+# Air-Travel-On-Time-Performance-and-Flight-Delay-Analysis
+Flight delays are influenced by operational, weather &amp; route factors. This project integrates BTS, NOAA, and OurAirports datasets using an automated ETL pipeline with PostgreSQL, MongoDB, and Streamlit. EDA and logistic regression (AUC = 0.629) provide insights into delay patterns, supporting reproducible analytics and data driven decision making.
