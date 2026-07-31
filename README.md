@@ -1,5 +1,5 @@
 # Flight Delay Analysis
-Flight delays are a common issue that affect both passengers and airlines. In this project, I explored what causes these delays by combining flight records, weather data, and airport information from public sources. The data iscleaned and merged into a single database, analyzed using interactive visualizations.
+Flight delays are a common issue that affect both passengers and airlines. In this project, I explored what causes these delays by combining flight records, weather data, and airport information from public sources. The data is cleaned and merged into a single database, analyzed using interactive visualizations.
 
 ## Data Sources
 
